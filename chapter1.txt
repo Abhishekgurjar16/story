@@ -1,0 +1,3 @@
+git ke basic fumction sikh ra hu sabse phle directry banai h 
+uske baad usme 3 filess banao 1 file ko save kr ke commit kr do usme commit message add kiya h
+uske baad jo bachi hui 2 files h unko commit krna h sath me commmit message bhi add krna h
