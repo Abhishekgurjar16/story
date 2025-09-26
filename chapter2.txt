@@ -1,0 +1,10 @@
+agar common line me git commit run krna h to hamko hamara email config krna pade ga sabe phle to 
+command :- git config --global user.emial "youremail"
+git config --global user.name "your name 
+1:-uske baad sabse phle directry banao
+2:-uske bbad usme file banao jisko add krna h 
+3:-uske baad git init kro 
+4:-uske baad git add file mane se file fko stage kro 
+5:-uske baad file ko commit krne ke liye aap ko git commit -m "message" use kro 
+6:-status check krne ke liye git status 
+7:-filee commit hui ki n ye check krne ke liye git logt use kro 
